@@ -1,0 +1,13 @@
+@import "tailwindcss";
+:root{
+--bg: #f8fafc;
+}
+
+
+body{
+@apply bg-[var(--bg)] text-slate-800 antialiased;
+}
+
+
+/* small custom utilities */
+.container-max{ max-width: 1200px; margin-left: auto; margin-right: auto; }
